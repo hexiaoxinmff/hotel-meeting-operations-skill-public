@@ -10,7 +10,7 @@ V0.2.1 FIX-003 曾未通过，FIX-004 整体尚未验证；本版本没有把它
 
 ## 下载与安装
 
-从本私有仓库的 **Releases → V0.3.0** 下载 `HM-002-V0.3.0-hotel-meeting-operations-skill.zip`。核对 `SHA256SUMS_V0.3.0.txt`，解压后按 `使用指南.md` 安装。
+从本公开仓库的 **Releases → V0.3.0** 下载 `HM-002-V0.3.0-hotel-meeting-operations-skill.zip`。核对 `SHA256SUMS_V0.3.0.txt`，解压后按 `使用指南.md` 安装。
 
 建议 Codex 用户级安装到 `%USERPROFILE%\.agents\skills\hotel-meeting-operations\`；项目级安装到 `<项目>\.agents\skills\hotel-meeting-operations\`。若同名目录已存在，不要覆盖。
 
