@@ -1,0 +1,3 @@
+HM-002 V0.3.0
+Package only; core Skill content remains the V0.3 MVP.
+Validation is simulation-only; this has not passed real hotel production acceptance.

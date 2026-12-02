@@ -1,0 +1,4 @@
+interface:
+  display_name: "酒店会务运营"
+  short_description: "协调酒店会议需求、资源匹配、BEO制作与跨部门执行闭环"
+  default_prompt: "请用 $hotel-meeting-operations 帮我整理这场会议的需求、待确认项和跨部门执行任务。"
